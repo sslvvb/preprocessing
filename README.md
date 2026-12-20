@@ -4,7 +4,7 @@
 Студент: Тырышкина А.Е.<br>
 Период исследования: январь — сентябрь 2019 года
 
-[Ноутбук с расчётами](analysis.ipynb) · [Исходные данные](autokz2019.csv) · [Очищенный датасет](clean.csv)
+[Код и результаты в Jupyter Notebook](https://github.com/sslvvb/preprocessing/blob/main/analysis.ipynb) · [Исходные данные](https://github.com/sslvvb/preprocessing/blob/main/autokz2019.csv) · [Очищенный датасет](https://github.com/sslvvb/preprocessing/blob/main/clean.csv)
 
 > На компанию приходится **1,13 % автомобилей и 1,89 % выручки** внутреннего рынка в очищенной выборке. Главный вопрос для руководства — как учитываются продажи Volkswagen. С июня они исчезают из отчётности компании, хотя в дилерских центрах Mercur Auto продолжаются.
 
@@ -110,4 +110,4 @@ Volkswagen обеспечивает 294 продажи из 394, включая 
 
 Скачайте [репозиторий](https://github.com/sslvvb/preprocessing) и откройте `analysis.ipynb` в Jupyter из папки с `autokz2019.csv`. Для анализа нужны pandas и matplotlib. Перезапустите ядро и выполните все ячейки по порядку. Ноутбук перезапишет `clean.csv` в той же папке и проверит результат повторным чтением.
 
-[Открыть ноутбук Jupyter с кодом и результатами](analysis.ipynb)
+[Открыть ноутбук Jupyter с кодом и результатами](https://github.com/sslvvb/preprocessing/blob/main/analysis.ipynb)
